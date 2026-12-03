@@ -1,26 +1,32 @@
-package school.sptech;
+package school.sptech.classes;
 
 public class Carta {
     private String nome;
-    private String elementoCarta;
     private String tipoCarta;
+    private String elementCarta;
     private Integer quantEstrelas;
     private String efeito;
     private Integer ataque;
     private Integer defesa;
 
-    // Construtor
-    public Carta(String nome, String elementoCarta, String tipoCarta, Integer quantEstrelas, String efeito, Integer ataque, Integer defesa) {
+    public Carta(String nome, String tipoCarta, String elementCarta, Integer quantEstrelas, String efeito, Integer ataque, Integer defesa) {
         this.nome = nome;
-        this.elementoCarta = elementoCarta;
         this.tipoCarta = tipoCarta;
+        this.elementCarta = elementCarta;
         this.quantEstrelas = quantEstrelas;
         this.efeito = efeito;
         this.ataque = ataque;
         this.defesa = defesa;
     }
 
-    // Getters e Setters
+    Boolean isMonstro(){
+        if (tipoCarta.equalsIgnoreCase("Monstro")){
+            return true;
+        }
+
+        return false;
+    }
+
     public String getNome() {
         return nome;
     }
@@ -29,20 +35,20 @@ public class Carta {
         this.nome = nome;
     }
 
-    public String getElementoCarta() {
-        return elementoCarta;
-    }
-
-    public void setElementoCarta(String elementoCarta) {
-        this.elementoCarta = elementoCarta;
-    }
-
     public String getTipoCarta() {
         return tipoCarta;
     }
 
     public void setTipoCarta(String tipoCarta) {
         this.tipoCarta = tipoCarta;
+    }
+
+    public String getElementCarta() {
+        return elementCarta;
+    }
+
+    public void setElementCarta(String elementCarta) {
+        this.elementCarta = elementCarta;
     }
 
     public Integer getQuantEstrelas() {
@@ -77,13 +83,12 @@ public class Carta {
         this.defesa = defesa;
     }
 
-    // To String
     @Override
     public String toString() {
         return "Carta{" +
                 "nome='" + nome + '\'' +
-                ", elementoCarta='" + elementoCarta + '\'' +
                 ", tipoCarta='" + tipoCarta + '\'' +
+                ", elementCarta='" + elementCarta + '\'' +
                 ", quantEstrelas=" + quantEstrelas +
                 ", efeito='" + efeito + '\'' +
                 ", ataque=" + ataque +

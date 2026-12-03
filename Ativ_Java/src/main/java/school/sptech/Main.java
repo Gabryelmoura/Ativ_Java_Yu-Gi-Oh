@@ -1,5 +1,9 @@
 package school.sptech;
 
+import school.sptech.DAO.CartaDao;
+import school.sptech.classes.Carta;
+import school.sptech.classes.Deck;
+
 public class Main {
     static void main() {
         Conexao conexao = new Conexao();
