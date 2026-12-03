@@ -13,9 +13,6 @@ public class Main {
 
         Carta c2 = new Carta("Avian", "Vento", "Monstro", 3,"", 1000, 1000);
 
-        Deck d1 = new Deck("Herói do elemento");
-
-
         cd1.salvar(c1);
         cd1.salvar(c2);
     }
